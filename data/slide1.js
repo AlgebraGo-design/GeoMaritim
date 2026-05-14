@@ -1,0 +1,5 @@
+(function(){var loadHandler=window['sl_{DAA0B8AF-4634-47A9-8FA9-58972972C6CE}'];loadHandler&&loadHandler(0, '<div id="spr0_2c42e365"><div id="spr1_2c42e365" class="kern slide"><img id="img3_2c42e365" src="data/img3.png" width="405px" height="720px" alt="" style="left:0px;top:0px;"/></div><div id="spr2_2c42e365" class="kern slide"><div id="spr3_2c42e365"><img id="img0_2c42e365" src="data/img0.png" width="405" height="721" alt="" style="top:-0.5px;"/></div><div id="spr4_2c42e365"><img id="img1_2c42e365" src="data/img1.png" width="405" height="721" alt="A phone screen shot of a video game\
+\
+AI-generated content may be incorrect." style="top:-0.5px;"/></div><div id="spr5_2c42e365" style="top:276.245px;"><a id="hl0_2c42e365" href="#" onclick="document.getElementById(\'coreSpr_742580890\').getCore().processTriggerEffect(this);document.getElementById(\'coreSpr_742580890\').getCore().gotoSlide(1, this);return false;"><img id="img2_2c42e365" src="data/img2.png" width="405" height="157" alt="A phone screen shot of a video game\
+\
+AI-generated content may be incorrect." style="top:0.112px;"/></a></div></div></div>', '{"s":[]}');})();
